@@ -1,0 +1,323 @@
+/* Admin Sidebar + Warm Bento Hybrid UI */
+
+main.admin-main {
+  max-width: none;
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  background: #f6f4ef;
+  color: #182b24;
+}
+
+.admin-auth-wrap {
+  min-height: 100vh;
+  background: #f6f4ef;
+  padding: 36px 20px 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.admin-auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 850;
+  letter-spacing: 1px;
+  color: #17382f;
+}
+
+.admin-auth-wrap > section {
+  width: 100%;
+  max-width: 480px;
+  padding: 0;
+}
+
+.admin-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f4ef;
+}
+
+/* Left Forest Sidebar */
+.admin-sidebar {
+  width: 248px;
+  flex-shrink: 0;
+  background: #17382f;
+  color: #fff;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.admin-sidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-height: 0;
+}
+
+.admin-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.admin-sidebar-brand:hover {
+  text-decoration: none;
+}
+
+.admin-sidebar-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #efb944;
+  color: #17382f;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 900;
+  font-style: italic;
+  flex-shrink: 0;
+}
+
+.admin-sidebar-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.admin-sidebar-title strong {
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+}
+
+.admin-sidebar-title span {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: rgba(216, 229, 223, 0.72);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.admin-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+}
+
+.admin-sidebar-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(232, 242, 237, 0.8);
+  font-size: 0.86rem;
+  font-weight: 550;
+  text-align: left;
+  justify-content: flex-start;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+
+.admin-sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fff;
+}
+
+.admin-sidebar-link[aria-selected='true'] {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-weight: 650;
+}
+
+.admin-sidebar-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 14px;
+}
+
+.admin-sidebar-footer .account-menu {
+  width: 100%;
+}
+
+.admin-sidebar-footer .account-trigger {
+  width: 100%;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border-radius: 12px;
+  padding: 8px 10px;
+}
+
+.admin-sidebar-footer .account-trigger:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.admin-sidebar-footer .account-avatar {
+  background: #efb944;
+  color: #17382f;
+}
+
+.admin-sidebar-footer .account-label {
+  flex: 1;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+
+.admin-sidebar-footer .account-dropdown {
+  top: auto;
+  bottom: calc(100% + 8px);
+  left: 0;
+  right: auto;
+  width: 100%;
+  min-width: 215px;
+}
+
+/* Main Bento Workspace */
+.admin-workspace {
+  flex: 1;
+  min-width: 0;
+  padding: 24px 28px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.admin-workspace-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-workspace-header .eyebrow {
+  margin: 0 0 2px;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: #5b6962;
+  font-weight: 700;
+}
+
+.admin-workspace-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  color: #182b24;
+}
+
+.admin-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Bento Card & Pill Upgrades inside Admin Workspace */
+.admin-shell .panel,
+.admin-shell .admin-filter-card,
+.admin-shell .table-wrap,
+.admin-shell .report-card,
+.admin-shell .field-card {
+  background: #fff;
+  border: 1px solid #e3ddd2;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(24, 43, 36, 0.03);
+}
+
+.admin-shell .admin-filter-card {
+  padding: 16px 18px;
+}
+
+.admin-shell .pills.admin-tabs button {
+  border-radius: 999px;
+}
+
+.admin-shell .pills.admin-tabs button[aria-pressed='true'] {
+  background: #17382f;
+  border-color: #17382f;
+  color: #fff;
+}
+
+.admin-shell table thead th {
+  background: #faf8f4;
+  color: #5b6962;
+  border-bottom-color: #ebe6dc;
+}
+
+.admin-shell table tbody tr:hover {
+  background: #faf8f4;
+}
+
+.admin-shell .admin-mobile-account {
+  display: none;
+}
+
+/* Responsive: collapse sidebar into top bar on tablet/mobile */
+@media (max-width: 960px) {
+  .admin-shell {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .admin-sidebar-top {
+    gap: 12px;
+  }
+
+  .admin-sidebar-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+
+  .admin-sidebar-link {
+    width: auto;
+    white-space: nowrap;
+    padding: 7px 12px;
+    border-radius: 999px;
+  }
+
+  .admin-sidebar-footer {
+    display: none;
+  }
+
+  .admin-shell .admin-mobile-account {
+    display: block;
+  }
+
+  .admin-workspace {
+    padding: 18px 16px 48px;
+  }
+}

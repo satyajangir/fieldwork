@@ -1,0 +1,25 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+.cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime uploads & logs
+server/uploads/
+*.log
+npm-debug.log*
+
+# Tests & temporary files
+coverage/
+.tmp/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/

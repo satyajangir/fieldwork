@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Self-levelling laser level</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M238 166l-60 82m60-82 64 82m-64-82v87" fill="none"/>
+    <rect x="212" y="156" width="52" height="15" rx="5" fill="#758b80"/>
+    <rect x="203" y="96" width="70" height="60" rx="10" fill="#efb944"/>
+    <rect x="209" y="106" width="57" height="26" rx="5" fill="#203a32"/>
+    <rect x="231" y="103" width="12" height="32" rx="5" fill="#89afa4"/>
+    <circle cx="238" cy="145" r="5" fill="#344c40"/>
+    <path d="M238 118l115-4v5z" fill="#de7353"/>
+    <path d="M180 246l-6 9m126-9 6 9" fill="none"/>
+  </g>
+</svg>

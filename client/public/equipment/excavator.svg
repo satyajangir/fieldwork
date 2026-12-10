@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Yellow compact excavator</title>
+  <defs>
+    <linearGradient id="paint" x2="0" y2="1"><stop stop-color="#f4c655"/><stop offset="1" stop-color="#dfa52e"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#90b4aa"/><stop offset="1" stop-color="#426c60"/></linearGradient>
+  </defs>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="245" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <!-- Rubber tracks, recessed drive wheels and tread. -->
+  <rect x="103" y="218" width="178" height="43" rx="21.5" fill="#203a32"/>
+  <rect x="112" y="225" width="160" height="29" rx="14.5" fill="#52685e"/>
+  <g fill="#a1b2a5" stroke="#273e34" stroke-width="4">
+    <circle cx="128" cy="240" r="11"/><circle cx="160" cy="240" r="10"/>
+    <circle cx="192" cy="240" r="10"/><circle cx="224" cy="240" r="10"/><circle cx="255" cy="240" r="11"/>
+  </g>
+  <g stroke="#809387" stroke-width="3" stroke-linecap="round">
+    <path d="M126 219h9m13 0h9m13 0h9m13 0h9m13 0h9m13 0h9M126 259h9m13 0h9m13 0h9m13 0h9m13 0h9m13 0h9"/>
+  </g>
+  <rect x="158" y="208" width="75" height="12" rx="3" fill="#344c40"/>
+  <!-- Counterweight and glazed operator cab. -->
+  <path d="M116 175q0-9 9-9h42v39h-51z" fill="url(#paint)" stroke="#344c40" stroke-width="3"/>
+  <path d="M161 114h64l17 65v28h-81z" fill="#344c40"/>
+  <path d="M169 122h48l13 49h-61z" fill="url(#glass)"/>
+  <path d="M177 126h9l-13 39h-4v-15z" fill="#c8ded4" opacity=".5"/>
+  <path d="M201 122v49" stroke="#344c40" stroke-width="4"/>
+  <path d="M164 178h69v27h-69z" fill="url(#paint)"/>
+  <path d="M112 195h134q8 0 8 8v10H112z" fill="url(#paint)" stroke="#344c40" stroke-width="3"/>
+  <path d="M160 113h68" stroke="#273e34" stroke-width="7" stroke-linecap="round"/>
+  <path d="M124 175v10m7-10v10m7-10v10" stroke="#725f31" stroke-width="3"/>
+  <path d="M217 186h9" stroke="#344c40" stroke-width="3" stroke-linecap="round"/>
+  <!-- Jointed boom and dipper arm. -->
+  <path d="M239 188L282 87q3-8 11-9l19 1q5 0 7 5l42 110-16 8-48-99-37 94z" fill="url(#paint)" stroke="#344c40" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M352 190l14 40" stroke="#344c40" stroke-width="8" stroke-linecap="round"/>
+  <!-- Hydraulic cylinders and exposed piston rods. -->
+  <path d="M249 177l25-58" stroke="#344c40" stroke-width="9" stroke-linecap="round"/>
+  <path d="M274 119l11-26" stroke="#a9bbb0" stroke-width="5"/>
+  <path d="M313 109l22 54" stroke="#344c40" stroke-width="8" stroke-linecap="round"/>
+  <path d="M335 163l10 24" stroke="#a9bbb0" stroke-width="4"/>
+  <path d="M248 169l28-78q5-14 18-15" fill="none" stroke="#52685e" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#52685e" stroke="#344c40" stroke-width="3"><circle cx="250" cy="190" r="7"/><circle cx="298" cy="91" r="6"/><circle cx="352" cy="195" r="6"/></g>
+  <!-- Curved digging bucket, cutting edge and teeth. -->
+  <path d="M361 220l23 3 5 27q-14 13-41 7l-14-17 23 2z" fill="#52685e" stroke="#344c40" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M346 253l-8 5m20 0-4 6m17-5-2 5m14-8 1 5" stroke="#344c40" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="366" cy="229" r="4" fill="#a1b2a5"/>
+</svg>

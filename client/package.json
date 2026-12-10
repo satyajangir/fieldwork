@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "name": "@fieldwork/client",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@elastic/charts": "^74.0.0",
+    "@fieldwork/shared": "1.0.0",
+    "moment": "^2.31.0",
+    "moment-timezone": "^0.5.48",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}

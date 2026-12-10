@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "name": "@fieldwork/shared",
+  "exports": {
+    "./rental": "./rental.js",
+    "./serviceAreas": "./serviceAreas.js"
+  }
+}

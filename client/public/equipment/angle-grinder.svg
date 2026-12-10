@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Angle grinder</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 170l120-58q18-7 24 7l7 18q4 12-13 19l-112 47z" fill="#efb944"/>
+    <path d="M268 125l30-14q17-3 22 9l6 17q3 12-13 19l-28 12z" fill="#758b80"/>
+    <circle cx="160" cy="194" r="40" fill="#758b80"/>
+    <circle cx="160" cy="194" r="25" fill="#d3ded4"/>
+    <path d="M115 196a46 46 0 0 1 90-10l-26 4q-3-15-19-15t-20 19z" fill="#344c40"/>
+    <circle cx="160" cy="194" r="9" fill="#344c40"/>
+    <path d="M197 161l-22-33 12-9 26 34z" fill="#203a32"/>
+    <path d="M320 139q30-4 34 17t25 14" fill="none"/>
+  </g>
+</svg>

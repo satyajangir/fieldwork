@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+<title id="title">Electric demolition hammer</title>
+<defs><linearGradient id="paint" x2="0" y2="1"><stop stop-color="#f4c655"/><stop offset="1" stop-color="#dfa52e"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#90b4aa"/><stop offset="1" stop-color="#426c60"/></linearGradient></defs>
+<rect width="480" height="320" fill="#e9efeb"/><circle cx="240" cy="160" r="120" fill="#dae6df"/><ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+
+<path d="M214 94h-40q-10 0-10 10v43q0 10 10 10h23" fill="none" stroke="#344c40" stroke-width="11" stroke-linejoin="round"/>
+<path d="M266 94h40q10 0 10 10v43q0 10-10 10h-23" fill="none" stroke="#344c40" stroke-width="11" stroke-linejoin="round"/>
+<path d="M164 107v31m152-31v31" stroke="#203a32" stroke-width="15" stroke-linecap="round"/>
+<path d="M207 91q0-10 10-10h46q10 0 10 10v60l-13 24h-40l-13-24z" fill="#efb944" stroke="#344c40" stroke-width="4"/>
+<rect x="216" y="87" width="48" height="13" rx="4" fill="#344c40"/>
+<path d="M219 112h42m-42 8h42m-42 8h42" stroke="#8c6c32" stroke-width="3"/>
+<path d="M219 151h42v53h-42z" fill="#efb944" stroke="#344c40" stroke-width="3"/>
+<path d="M226 158v36m28-36v36" stroke="#ffe095" stroke-width="3"/>
+<path d="M220 204h40v16h-40z" fill="#52685e" stroke="#344c40" stroke-width="3"/>
+<rect x="229" y="219" width="22" height="16" rx="3" fill="#344c40"/>
+<path d="M235 235h10v35l-5 13-5-13z" fill="#8da79a" stroke="#52685e" stroke-width="2"/>
+<path d="M278 153q41 21 28 61t20 39" fill="none" stroke="#344c40" stroke-width="4" stroke-linecap="round"/>
+<circle cx="215" cy="142" r="3" fill="#52685e"/><circle cx="265" cy="142" r="3" fill="#52685e"/>
+</svg>

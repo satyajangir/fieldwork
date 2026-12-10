@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Backhoe loader</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 184L89 112 62 188l-11 2 30-102 14-3 52 88z" fill="#efb944"/>
+    <path d="M62 183l-8 27-37-5 17-7 6-19z" fill="#758b80"/>
+    <path d="M158 171l8-71h58l21 71z" fill="#89afa4"/>
+    <path d="M196 102v66" fill="none"/>
+    <rect x="158" y="96" width="73" height="8" rx="5" fill="#344c40"/>
+    <path d="M116 166h115l45 16 9 37H109z" fill="#efb944"/>
+    <path d="M233 170l67 27 42 21-5 10-102-36z" fill="#efb944"/>
+    <path d="M334 199l15 20 41 7-9 13h-50z" fill="#758b80"/>
+    <circle cx="145" cy="224" r="32" fill="#203a32"/>
+    <circle cx="145" cy="224" r="20.48" fill="#758b80"/>
+    <circle cx="145" cy="224" r="8.96" fill="#efb944"/>
+    <circle cx="263" cy="224" r="32" fill="#203a32"/>
+    <circle cx="263" cy="224" r="20.48" fill="#758b80"/>
+    <circle cx="263" cy="224" r="8.96" fill="#efb944"/>
+    <path d="M123 182h23m-23 7h23m-23 7h23" fill="none"/>
+  </g>
+</svg>

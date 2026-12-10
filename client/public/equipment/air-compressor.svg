@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Portable air compressor</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 198v-54q0-15 19-15h133l35 32v39z" fill="#efb944"/>
+    <rect x="123" y="144" width="66" height="39" rx="5" fill="#758b80"/>
+    <path d="M131 154h49m-49 9h49m-49 9h49" fill="none"/>
+    <rect x="209" y="144" width="43" height="36" rx="5" fill="#efb944"/>
+    <circle cx="242" cy="162" r="4" fill="#203a32"/>
+    <path d="M104 198h192l61 26-4 6-64-19H104z" fill="#344c40"/>
+    <circle cx="176" cy="225" r="28" fill="#203a32"/>
+    <circle cx="176" cy="225" r="17.92" fill="#758b80"/>
+    <circle cx="176" cy="225" r="7.840000000000001" fill="#efb944"/>
+    <path d="M276 211v34h16" fill="none"/>
+    <rect x="149" y="121" width="36" height="7" rx="5" fill="#344c40"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Traffic cones</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(294 227) scale(0.82)">
+    <path d="M-53 0l10-9h83L55 0v8H-53z" fill="#344c40"/>
+    <path d="M-37-9l28-121q2-8 10-8t10 8L39-9z" fill="#d96938"/>
+    <path d="M-23-71l6-28h36l7 28z" fill="#d3ded4"/>
+    <path d="M-34-22l5-20h60l5 20z" fill="#d3ded4"/>
+    </g>
+    <g transform="translate(198 252) scale(1.18)">
+    <path d="M-53 0l10-9h83L55 0v8H-53z" fill="#344c40"/>
+    <path d="M-37-9l28-121q2-8 10-8t10 8L39-9z" fill="#d96938"/>
+    <path d="M-23-71l6-28h36l7 28z" fill="#d3ded4"/>
+    <path d="M-34-22l5-20h60l5 20z" fill="#d3ded4"/>
+    </g>
+  </g>
+</svg>

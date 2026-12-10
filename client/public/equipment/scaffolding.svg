@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Aluminium scaffolding tower</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M145 238V67m178 171V67M154 237V68m160 169V68M145 70h178M145 138l178 97m0-97-178 97M145 133l178-57m0 57L145 76" fill="none"/>
+    <rect x="133" y="131" width="201" height="9" rx="5" fill="#efb944"/>
+    <rect x="133" y="224" width="201" height="9" rx="5" fill="#efb944"/>
+    <path d="M170 219V146m24 73v-73m-24 14h24m-24 17h24m-24 17h24m-24 17h24" fill="none"/>
+    <circle cx="148" cy="247" r="10" fill="#203a32"/>
+    <circle cx="148" cy="247" r="6.4" fill="#758b80"/>
+    <circle cx="148" cy="247" r="2.8000000000000003" fill="#efb944"/>
+    <circle cx="319" cy="247" r="10" fill="#203a32"/>
+    <circle cx="319" cy="247" r="6.4" fill="#758b80"/>
+    <circle cx="319" cy="247" r="2.8000000000000003" fill="#efb944"/>
+  </g>
+</svg>

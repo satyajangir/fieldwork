@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2306" viewBox="0 0 1600 2306" role="img" aria-labelledby="title desc">
+<title id="title">Fieldwork rental flow by customer, admin, manager and staff</title>
+<desc id="desc">Opening service-area decision followed by nine stages of the implemented rental lifecycle, with role assignments, exception paths and data flow.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#447664"/></marker></defs>
+<rect width="1600" height="2306" fill="#f5f7f2"/><g font-family="Arial, Helvetica, sans-serif"><rect x="0" y="0" width="1600" height="145" rx="0" fill="#123e32" stroke="none"/>
+<text x="54" y="42" font-size="16" font-weight="700" fill="#ffc960">FIELDWORK    /    EQUIPMENT RENTAL</text>
+<text x="51" y="105" font-size="49" font-weight="700" fill="#ffffff">How a rental moves from delivery address to return</text>
+<text x="52" y="200" font-size="32" font-weight="700" fill="#183c33">01   Check the delivery site</text>
+<rect x="52" y="224" width="1496" height="55" rx="10" fill="#fff2cd" stroke="none"/>
+<text x="73" y="259" font-size="19" font-weight="400" fill="#183c33">On storefront entry, verify the delivery site against active zones before showing equipment. Checkout reuses the verified address and coordinates.</text>
+<rect x="52" y="308" width="405" height="142" rx="12" fill="#ffffff" stroke="#c8d7ce"/>
+<text x="72" y="345" font-size="23" font-weight="700" fill="#183c33">Customer opens the site</text>
+<text x="72" y="377" font-size="18" font-weight="400" fill="#24473c">Choose the job-site address or map pin. If</text>
+<text x="72" y="402" font-size="18" font-weight="400" fill="#24473c">location access is denied, select the site</text>
+<text x="72" y="427" font-size="18" font-weight="400" fill="#24473c">manually.</text>
+<rect x="516" y="308" width="398" height="142" rx="12" fill="#deeee5" stroke="#c8d7ce"/>
+<text x="536" y="345" font-size="23" font-weight="700" fill="#183c33">Is the site serviceable?</text>
+<text x="536" y="377" font-size="18" font-weight="400" fill="#24473c">Test the selected coordinates against active</text>
+<text x="536" y="402" font-size="18" font-weight="400" fill="#24473c">Jaipur delivery zones. The delivery site can</text>
+<text x="536" y="427" font-size="18" font-weight="400" fill="#24473c">differ from the customer’s current location.</text>
+<rect x="990" y="298" width="558" height="85" rx="12" fill="#e3f3e8" stroke="#c8d7ce"/>
+<text x="1010" y="335" font-size="23" font-weight="700" fill="#183c33">Yes  →  Continue to equipment</text>
+<text x="1010" y="367" font-size="18" font-weight="400" fill="#24473c">Use this delivery site when preparing the request.</text>
+<rect x="990" y="399" width="558" height="110" rx="12" fill="#fbeadd" stroke="#c8d7ce"/>
+<text x="1010" y="436" font-size="23" font-weight="700" fill="#183c33">No  →  Choose another site</text>
+<text x="1010" y="468" font-size="18" font-weight="400" fill="#24473c">Explain the coverage limit. Return to address selection and</text>
+<text x="1010" y="493" font-size="18" font-weight="400" fill="#24473c">check the new site before requesting delivery.</text>
+<path d="M458 378 H507" fill="none" stroke="#447664" stroke-width="3" marker-end="url(#a)"/>
+<path d="M915 378 H948 V340 H980" fill="none" stroke="#447664" stroke-width="3" marker-end="url(#a)"/>
+<path d="M948 378 V447 H980" fill="none" stroke="#447664" stroke-width="3" marker-end="url(#a)"/>
+<text x="52" y="551" font-size="32" font-weight="700" fill="#183c33">02   Follow the rental by role</text>
+<text x="52" y="589" font-size="20" font-weight="400" fill="#183c33">Read down for the sequence and across for the handoff. A dash means the role has no required action at that step.</text>
+<rect x="52" y="615" width="283" height="52" rx="6" fill="#183d32" stroke="none"/>
+<text x="65" y="648" font-size="21" font-weight="700" fill="#ffffff">Stage and system result</text>
+<rect x="337" y="615" width="318" height="52" rx="6" fill="#365f4b" stroke="none"/>
+<text x="350" y="648" font-size="21" font-weight="700" fill="#ffffff">Customer</text>
+<rect x="657" y="615" width="302" height="52" rx="6" fill="#36546b" stroke="none"/>
+<text x="670" y="648" font-size="21" font-weight="700" fill="#ffffff">Admin</text>
+<rect x="961" y="615" width="302" height="52" rx="6" fill="#63503d" stroke="none"/>
+<text x="974" y="648" font-size="21" font-weight="700" fill="#ffffff">Manager</text>
+<rect x="1265" y="615" width="281" height="52" rx="6" fill="#4f536d" stroke="none"/>
+<text x="1278" y="648" font-size="21" font-weight="700" fill="#ffffff">Staff</text>
+<rect x="52" y="677" width="1496" height="133" rx="8" fill="#ffffff" stroke="none"/>
+<text x="67" y="700" font-size="13" font-weight="700" fill="#426e57">STEP 01</text>
+<text x="67" y="729" font-size="22" font-weight="700" fill="#24473c">Browse and plan</text>
+<text x="67" y="755" font-size="16" font-weight="400" fill="#456c57">Catalog → rental estimate</text>
+<rect x="337" y="689" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="710" font-size="18" font-weight="400" fill="#24473c">Search equipment, read reviews</text>
+<text x="352" y="735" font-size="18" font-weight="400" fill="#24473c">and choose dates and units.</text>
+<text x="352" y="760" font-size="18" font-weight="400" fill="#24473c">Compare the daily rate and</text>
+<text x="352" y="785" font-size="18" font-weight="400" fill="#24473c">availability.</text>
+<rect x="657" y="689" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="710" font-size="18" font-weight="400" fill="#24473c">Maintain the catalog, stock</text>
+<text x="672" y="735" font-size="18" font-weight="400" fill="#24473c">counts, service zones and</text>
+<text x="672" y="760" font-size="18" font-weight="400" fill="#24473c">maintenance dates.</text>
+<rect x="961" y="689" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="710" font-size="18" font-weight="400" fill="#24473c">Can update equipment, stock,</text>
+<text x="976" y="735" font-size="18" font-weight="400" fill="#24473c">service zones and maintenance</text>
+<text x="976" y="760" font-size="18" font-weight="400" fill="#24473c">dates.</text>
+<rect x="1265" y="689" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="710" font-size="18" font-weight="400" fill="#24473c">—</text>
+<rect x="52" y="816" width="1496" height="114" rx="8" fill="#edf3ee" stroke="none"/>
+<text x="67" y="839" font-size="13" font-weight="700" fill="#426e57">STEP 02</text>
+<text x="67" y="868" font-size="22" font-weight="700" fill="#24473c">Submit a request</text>
+<text x="67" y="894" font-size="16" font-weight="400" fill="#456c57">Validated → Pending</text>
+<rect x="337" y="828" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="849" font-size="18" font-weight="400" fill="#24473c">Sign in and submit one item or the</text>
+<text x="352" y="874" font-size="18" font-weight="400" fill="#24473c">cart with contact and delivery</text>
+<text x="352" y="899" font-size="18" font-weight="400" fill="#24473c">details.</text>
+<rect x="657" y="828" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="849" font-size="18" font-weight="400" fill="#24473c">Can create a walk-in booking</text>
+<text x="672" y="874" font-size="18" font-weight="400" fill="#24473c">directly as Confirmed. Payment</text>
+<text x="672" y="899" font-size="18" font-weight="400" fill="#24473c">still gates assignment.</text>
+<rect x="961" y="828" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="849" font-size="18" font-weight="400" fill="#24473c">Can also create walk-ins. For</text>
+<text x="976" y="874" font-size="18" font-weight="400" fill="#24473c">online requests, review details in</text>
+<text x="976" y="899" font-size="18" font-weight="400" fill="#24473c">the booking queue.</text>
+<rect x="1265" y="828" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="849" font-size="18" font-weight="400" fill="#24473c">—</text>
+<rect x="52" y="936" width="1496" height="114" rx="8" fill="#ffffff" stroke="none"/>
+<text x="67" y="959" font-size="13" font-weight="700" fill="#426e57">STEP 03</text>
+<text x="67" y="988" font-size="22" font-weight="700" fill="#24473c">Review availability</text>
+<text x="67" y="1014" font-size="16" font-weight="400" fill="#456c57">Pending → Approved or Cancelled</text>
+<rect x="337" y="948" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="969" font-size="18" font-weight="400" fill="#24473c">Track the request in My Rentals.</text>
+<text x="352" y="994" font-size="18" font-weight="400" fill="#24473c">While pending, edit up to three</text>
+<text x="352" y="1019" font-size="18" font-weight="400" fill="#24473c">times or cancel.</text>
+<rect x="657" y="948" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="969" font-size="18" font-weight="400" fill="#24473c">Approve a serviceable request</text>
+<text x="672" y="994" font-size="18" font-weight="400" fill="#24473c">after checking capacity, or cancel</text>
+<text x="672" y="1019" font-size="18" font-weight="400" fill="#24473c">it.</text>
+<rect x="961" y="948" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="969" font-size="18" font-weight="400" fill="#24473c">Has the same approval authority.</text>
+<text x="976" y="994" font-size="18" font-weight="400" fill="#24473c">One authorized operator makes</text>
+<text x="976" y="1019" font-size="18" font-weight="400" fill="#24473c">the decision.</text>
+<rect x="1265" y="948" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="969" font-size="18" font-weight="400" fill="#24473c">—</text>
+<rect x="52" y="1056" width="1496" height="114" rx="8" fill="#edf3ee" stroke="none"/>
+<text x="67" y="1079" font-size="13" font-weight="700" fill="#426e57">STEP 04</text>
+<text x="67" y="1108" font-size="22" font-weight="700" fill="#24473c">Take payment</text>
+<text x="67" y="1134" font-size="16" font-weight="400" fill="#456c57">Approved → Confirmed</text>
+<rect x="337" y="1068" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1089" font-size="18" font-weight="400" fill="#24473c">Pay in My Rentals through</text>
+<text x="352" y="1114" font-size="18" font-weight="400" fill="#24473c">Razorpay within 24 hours of</text>
+<text x="352" y="1139" font-size="18" font-weight="400" fill="#24473c">approval.</text>
+<rect x="657" y="1068" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1089" font-size="18" font-weight="400" fill="#24473c">Monitor payment and record an</text>
+<text x="672" y="1114" font-size="18" font-weight="400" fill="#24473c">eligible offline payment.</text>
+<rect x="961" y="1068" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1089" font-size="18" font-weight="400" fill="#24473c">Can record offline payment and</text>
+<text x="976" y="1114" font-size="18" font-weight="400" fill="#24473c">manage billing adjustments.</text>
+<rect x="1265" y="1068" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1089" font-size="18" font-weight="400" fill="#24473c">—</text>
+<rect x="52" y="1176" width="1496" height="114" rx="8" fill="#ffffff" stroke="none"/>
+<text x="67" y="1199" font-size="13" font-weight="700" fill="#426e57">STEP 05</text>
+<text x="67" y="1228" font-size="22" font-weight="700" fill="#24473c">Schedule field work</text>
+<text x="67" y="1254" font-size="16" font-weight="400" fill="#456c57">Paid + Confirmed → tasks assigned</text>
+<rect x="337" y="1188" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1209" font-size="18" font-weight="400" fill="#24473c">View delivery and pickup schedules</text>
+<text x="352" y="1234" font-size="18" font-weight="400" fill="#24473c">in My Rentals.</text>
+<rect x="657" y="1188" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1209" font-size="18" font-weight="400" fill="#24473c">Can assign or reassign each open</text>
+<text x="672" y="1234" font-size="18" font-weight="400" fill="#24473c">task to an active staff member.</text>
+<rect x="961" y="1188" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1209" font-size="18" font-weight="400" fill="#24473c">Choose the worker, site, contact</text>
+<text x="976" y="1234" font-size="18" font-weight="400" fill="#24473c">and due time for delivery and</text>
+<text x="976" y="1259" font-size="18" font-weight="400" fill="#24473c">pickup.</text>
+<rect x="1265" y="1188" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1209" font-size="18" font-weight="400" fill="#24473c">Open My Tasks to see the</text>
+<text x="1280" y="1234" font-size="18" font-weight="400" fill="#24473c">assigned job and site details.</text>
+<rect x="52" y="1296" width="1496" height="114" rx="8" fill="#edf3ee" stroke="none"/>
+<text x="67" y="1319" font-size="13" font-weight="700" fill="#426e57">STEP 06</text>
+<text x="67" y="1348" font-size="22" font-weight="700" fill="#24473c">Deliver the equipment</text>
+<text x="67" y="1374" font-size="16" font-weight="400" fill="#456c57">Delivery → checked out</text>
+<rect x="337" y="1308" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1329" font-size="18" font-weight="400" fill="#24473c">Receive the equipment at the</text>
+<text x="352" y="1354" font-size="18" font-weight="400" fill="#24473c">delivery site.</text>
+<rect x="657" y="1308" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1329" font-size="18" font-weight="400" fill="#24473c">Monitor dispatch and outstanding</text>
+<text x="672" y="1354" font-size="18" font-weight="400" fill="#24473c">deliveries.</text>
+<rect x="961" y="1308" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1329" font-size="18" font-weight="400" fill="#24473c">Follow up on due deliveries and</text>
+<text x="976" y="1354" font-size="18" font-weight="400" fill="#24473c">update an unfinished assignment</text>
+<text x="976" y="1379" font-size="18" font-weight="400" fill="#24473c">when needed.</text>
+<rect x="1265" y="1308" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1329" font-size="18" font-weight="400" fill="#24473c">On or after the scheduled day,</text>
+<text x="1280" y="1354" font-size="18" font-weight="400" fill="#24473c">verify the full unit count and</text>
+<text x="1280" y="1379" font-size="18" font-weight="400" fill="#24473c">mark delivery complete.</text>
+<rect x="52" y="1416" width="1496" height="114" rx="8" fill="#ffffff" stroke="none"/>
+<text x="67" y="1439" font-size="13" font-weight="700" fill="#426e57">STEP 07</text>
+<text x="67" y="1468" font-size="22" font-weight="700" fill="#24473c">Handle changes</text>
+<text x="67" y="1494" font-size="16" font-weight="400" fill="#456c57">Optional branch during rental</text>
+<rect x="337" y="1428" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1449" font-size="18" font-weight="400" fill="#24473c">Request an extension, collection or</text>
+<text x="352" y="1474" font-size="18" font-weight="400" fill="#24473c">cancellation. Withdraw a pending</text>
+<text x="352" y="1499" font-size="18" font-weight="400" fill="#24473c">request if plans change.</text>
+<rect x="657" y="1428" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1449" font-size="18" font-weight="400" fill="#24473c">Preview and approve or decline a</text>
+<text x="672" y="1474" font-size="18" font-weight="400" fill="#24473c">request. Review any extra charge</text>
+<text x="672" y="1499" font-size="18" font-weight="400" fill="#24473c">or refund.</text>
+<rect x="961" y="1428" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1449" font-size="18" font-weight="400" fill="#24473c">Can review the same request.</text>
+<text x="976" y="1474" font-size="18" font-weight="400" fill="#24473c">Check availability for an extension</text>
+<text x="976" y="1499" font-size="18" font-weight="400" fill="#24473c">and coordinate collection.</text>
+<rect x="1265" y="1428" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1449" font-size="18" font-weight="400" fill="#24473c">Follow the assigned schedule</text>
+<text x="1280" y="1474" font-size="18" font-weight="400" fill="#24473c">for the field visit.</text>
+<rect x="52" y="1536" width="1496" height="133" rx="8" fill="#edf3ee" stroke="none"/>
+<text x="67" y="1559" font-size="13" font-weight="700" fill="#426e57">STEP 08</text>
+<text x="67" y="1588" font-size="22" font-weight="700" fill="#24473c">Collect and inspect</text>
+<text x="67" y="1614" font-size="16" font-weight="400" fill="#456c57">Pickup → Completed</text>
+<rect x="337" y="1548" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1569" font-size="18" font-weight="400" fill="#24473c">Return the equipment for the</text>
+<text x="352" y="1594" font-size="18" font-weight="400" fill="#24473c">scheduled collection.</text>
+<rect x="657" y="1548" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1569" font-size="18" font-weight="400" fill="#24473c">Monitor returns and rentals</text>
+<text x="672" y="1594" font-size="18" font-weight="400" fill="#24473c">awaiting inspection.</text>
+<rect x="961" y="1548" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1569" font-size="18" font-weight="400" fill="#24473c">Coordinate overdue pickups.</text>
+<text x="976" y="1594" font-size="18" font-weight="400" fill="#24473c">Release a damage hold once the</text>
+<text x="976" y="1619" font-size="18" font-weight="400" fill="#24473c">equipment is ready.</text>
+<rect x="1265" y="1548" width="1" height="109" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1569" font-size="18" font-weight="400" fill="#24473c">After delivery, confirm all</text>
+<text x="1280" y="1594" font-size="18" font-weight="400" fill="#24473c">returned units. Enter damaged</text>
+<text x="1280" y="1619" font-size="18" font-weight="400" fill="#24473c">quantity and describe any</text>
+<text x="1280" y="1644" font-size="18" font-weight="400" fill="#24473c">damage.</text>
+<rect x="52" y="1675" width="1496" height="114" rx="8" fill="#ffffff" stroke="none"/>
+<text x="67" y="1698" font-size="13" font-weight="700" fill="#426e57">STEP 09</text>
+<text x="67" y="1727" font-size="22" font-weight="700" fill="#24473c">Review and report</text>
+<text x="67" y="1753" font-size="16" font-weight="400" fill="#456c57">Completed → review and reporting</text>
+<rect x="337" y="1687" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="352" y="1708" font-size="18" font-weight="400" fill="#24473c">Rate and review equipment from a</text>
+<text x="352" y="1733" font-size="18" font-weight="400" fill="#24473c">completed rental. Published reviews</text>
+<text x="352" y="1758" font-size="18" font-weight="400" fill="#24473c">appear on its detail page.</text>
+<rect x="657" y="1687" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="672" y="1708" font-size="18" font-weight="400" fill="#24473c">Moderate reviews, read reports</text>
+<text x="672" y="1733" font-size="18" font-weight="400" fill="#24473c">and audit history, and manage</text>
+<text x="672" y="1758" font-size="18" font-weight="400" fill="#24473c">staff accounts.</text>
+<rect x="961" y="1687" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="976" y="1708" font-size="18" font-weight="400" fill="#24473c">Moderate reviews and read</text>
+<text x="976" y="1733" font-size="18" font-weight="400" fill="#24473c">demand, utilization, booking value</text>
+<text x="976" y="1758" font-size="18" font-weight="400" fill="#24473c">and schedule reports.</text>
+<rect x="1265" y="1687" width="1" height="90" rx="0" fill="#d0ded4" stroke="none"/>
+<text x="1280" y="1708" font-size="18" font-weight="400" fill="#24473c">See completed work in</text>
+<text x="1280" y="1733" font-size="18" font-weight="400" fill="#24473c">assigned tasks.</text>
+<text x="52" y="1846" font-size="32" font-weight="700" fill="#183c33">03   What the system does at each decision</text>
+<rect x="52" y="1872" width="740" height="148" rx="12" fill="#f6f8ef" stroke="#c8d7ce"/>
+<text x="72" y="1909" font-size="23" font-weight="700" fill="#183c33">At submission</text>
+<text x="72" y="1941" font-size="18" font-weight="400" fill="#24473c">Reject invalid dates, maintenance conflicts, insufficient units or duplicate requests.</text>
+<text x="72" y="1966" font-size="18" font-weight="400" fill="#24473c">Calculate inclusive rental days × units × daily rate. If a cart item fails, roll back that</text>
+<text x="72" y="1991" font-size="18" font-weight="400" fill="#24473c">batch.</text>
+<rect x="808" y="1872" width="740" height="148" rx="12" fill="#f6f8ef" stroke="#c8d7ce"/>
+<text x="828" y="1909" font-size="23" font-weight="700" fill="#183c33">At payment</text>
+<text x="828" y="1941" font-size="18" font-weight="400" fill="#24473c">Verify the payment signature or process a signed webhook. A successful payment</text>
+<text x="828" y="1966" font-size="18" font-weight="400" fill="#24473c">confirms the booking. An unpaid approval expires after 24 hours.</text>
+<rect x="52" y="2026" width="740" height="148" rx="12" fill="#f6f8ef" stroke="#c8d7ce"/>
+<text x="72" y="2063" font-size="23" font-weight="700" fill="#183c33">At cancellation</text>
+<text x="72" y="2095" font-size="18" font-weight="400" fill="#24473c">Apply the booking’s cancellation rules. Eligible paid cancellations trigger a refund.</text>
+<text x="72" y="2120" font-size="18" font-weight="400" fill="#24473c">Operations can retry a failed refund. Competing pending requests can be cancelled if</text>
+<text x="72" y="2145" font-size="18" font-weight="400" fill="#24473c">stock is exhausted.</text>
+<rect x="808" y="2026" width="740" height="148" rx="12" fill="#f6f8ef" stroke="#c8d7ce"/>
+<text x="828" y="2063" font-size="23" font-weight="700" fill="#183c33">After pickup</text>
+<text x="828" y="2095" font-size="18" font-weight="400" fill="#24473c">Damaged units stay out of service until operations releases the hold. Completion</text>
+<text x="828" y="2120" font-size="18" font-weight="400" fill="#24473c">enables the customer review. Reports use stored booking, equipment and task records.</text>
+<rect x="52" y="2202" width="1496" height="71" rx="10" fill="#173e32" stroke="none"/>
+<text x="72" y="2231" font-size="15" font-weight="700" fill="#ffd27a">DATA FLOW</text>
+<text x="72" y="2257" font-size="19" font-weight="400" fill="#ffffff">React storefront and operations desk  →  Express API with session and role checks  →  MongoDB     •     Razorpay processes payments and refunds.</text></g></svg>

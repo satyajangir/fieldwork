@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+<title id="title">Portable site generator</title>
+<defs><linearGradient id="paint" x2="0" y2="1"><stop stop-color="#f4c655"/><stop offset="1" stop-color="#dfa52e"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#90b4aa"/><stop offset="1" stop-color="#426c60"/></linearGradient></defs>
+<rect width="480" height="320" fill="#e9efeb"/><circle cx="240" cy="160" r="120" fill="#dae6df"/><ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+
+<path d="M151 113V96q0-8 8-8h150q8 0 8 8v17" fill="none" stroke="#344c40" stroke-width="8"/>
+<rect x="138" y="116" width="198" height="122" rx="11" fill="#52685e"/>
+<rect x="150" y="111" width="173" height="39" rx="8" fill="#efb944" stroke="#344c40" stroke-width="3"/>
+<rect x="215" y="105" width="33" height="7" rx="3" fill="#344c40"/>
+<rect x="150" y="158" width="71" height="67" rx="7" fill="#344c40"/>
+<circle cx="185" cy="191" r="25" fill="#7f978b" stroke="#203a32" stroke-width="4"/>
+<circle cx="185" cy="191" r="12" fill="#52685e"/><circle cx="185" cy="191" r="4" fill="#c1d1c5"/>
+<path d="M185 171v8m0 25v8m-20-20h8m25 0h8m-35-15 6 6m17 17 6 6m0-29-6 6m-17 17-6 6" stroke="#344c40" stroke-width="3"/>
+<rect x="233" y="158" width="89" height="67" rx="5" fill="#efb944" stroke="#344c40" stroke-width="3"/>
+<rect x="245" y="167" width="29" height="14" rx="2" fill="#344c40"/><path d="M250 174h18" stroke="#9cbaab" stroke-width="2"/>
+<circle cx="299" cy="174" r="5" fill="#52685e"/>
+<g fill="#344c40"><circle cx="252" cy="202" r="10"/><circle cx="287" cy="202" r="10"/></g>
+<path d="M249 199v5m6-5v5m29-5v5m6-5v5" stroke="#c1d1c5" stroke-width="2"/>
+<path d="M309 195v19" stroke="#344c40" stroke-width="4"/>
+<rect x="127" y="106" width="220" height="139" rx="15" fill="none" stroke="#203a32" stroke-width="9"/>
+<path d="M140 247v10h28v-10m138 0v10h28v-10" fill="#344c40"/>
+</svg>

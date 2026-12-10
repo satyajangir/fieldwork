@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+<title id="title">Compact tracked loader</title>
+<defs><linearGradient id="paint" x2="0" y2="1"><stop stop-color="#f4c655"/><stop offset="1" stop-color="#dfa52e"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#90b4aa"/><stop offset="1" stop-color="#426c60"/></linearGradient></defs>
+<rect width="480" height="320" fill="#e9efeb"/><circle cx="240" cy="160" r="120" fill="#dae6df"/><ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+
+<path d="M136 180v-56q0-9 9-9h80l18 70z" fill="#344c40"/>
+<path d="M145 123h72l13 54h-85z" fill="#5e857c"/>
+<path d="M156 127h10l-16 43h-5v-16z" fill="#c8ded4" opacity=".5"/>
+<path d="M181 124v52m-34-27h76" stroke="#344c40" stroke-width="4"/>
+<path d="M133 115h94" stroke="#273e34" stroke-width="7" stroke-linecap="round"/>
+<path d="M114 174h30v18h99l20 26H110v-31q0-13 4-13z" fill="#efb944" stroke="#344c40" stroke-width="3"/>
+<path d="M120 184v15m7-15v15m7-15v15" stroke="#725f31" stroke-width="3"/>
+<rect x="103" y="215" width="178" height="44" rx="22" fill="#203a32"/>
+<rect x="112" y="222" width="160" height="30" rx="15" fill="#52685e"/>
+<g fill="#a1b2a5" stroke="#273e34" stroke-width="4"><circle cx="128" cy="237" r="11"/><circle cx="160" cy="237" r="10"/><circle cx="192" cy="237" r="10"/><circle cx="224" cy="237" r="10"/><circle cx="255" cy="237" r="11"/></g>
+<path d="M127 216h9m13 0h9m13 0h9m13 0h9m13 0h9m13 0h9M127 258h9m13 0h9m13 0h9m13 0h9m13 0h9m13 0h9" stroke="#809387" stroke-width="3"/>
+<path d="M147 184l16-17 110 47 48 8-4 17-54-9z" fill="#efb944" stroke="#344c40" stroke-width="4" stroke-linejoin="round"/>
+<path d="M205 178l50 30" stroke="#344c40" stroke-width="9" stroke-linecap="round"/><path d="M255 208l34 17" stroke="#a9bbb0" stroke-width="5"/>
+<circle cx="157" cy="182" r="6" fill="#52685e" stroke="#344c40" stroke-width="3"/>
+<path d="M313 215l16 1 20 30 49 5-9 10h-70l-22-20z" fill="#52685e" stroke="#344c40" stroke-width="4" stroke-linejoin="round"/>
+<path d="M330 221l18 27 40 6" fill="none" stroke="#849c8e" stroke-width="3"/><circle cx="315" cy="232" r="4" fill="#a1b2a5"/>
+</svg>

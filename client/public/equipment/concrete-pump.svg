@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title">
+  <title id="title">Trailer concrete pump</title>
+  <rect width="480" height="320" fill="#e9efeb"/>
+  <circle cx="240" cy="160" r="120" fill="#dae6df"/>
+  <ellipse cx="240" cy="264" rx="155" ry="9" fill="#b9ccc0"/>
+  <g stroke="#344c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M93 160h117l34 23v38H93z" fill="#efb944"/>
+    <path d="M245 174h65l-15 40h-39z" fill="#758b80"/>
+    <rect x="101" y="147" width="71" height="14" rx="5" fill="#758b80"/>
+    <path d="M97 210h207v10H97z" fill="#344c40"/>
+    <path d="M300 218l60 17h13M109 221v24m180-24v24" fill="none"/>
+    <circle cx="179" cy="226" r="28" fill="#203a32"/>
+    <circle cx="179" cy="226" r="17.92" fill="#758b80"/>
+    <circle cx="179" cy="226" r="7.840000000000001" fill="#efb944"/>
+    <path d="M108 173h48m-48 9h48m-48 9h48" fill="none"/>
+    <path d="M264 210h22v-19q0-16 18-16h31v10h-28q-9 0-9 11v22h-34z" fill="#758b80"/>
+  </g>
+</svg>
